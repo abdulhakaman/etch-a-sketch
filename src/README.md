@@ -23,4 +23,4 @@ A browser-based Etch-a-Sketch drawing application built using HTML, CSS, and Jav
 
 ## Author
 
-Abdi Aman
+Abdulhakim Aman bdos
